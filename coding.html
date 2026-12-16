@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Code Academy</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff7fa;
+    color: #444;
+}
+
+header {
+    background: linear-gradient(135deg, #e879a9, #f5a9c8);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+nav {
+    background: white;
+    padding: 18px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    box-shadow: 0 2px 8px #ead4df;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d94e88;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a52c61;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h2 {
+    color: #d94e88;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #edd6e1;
+}
+
+.container h2 {
+    text-align: center;
+    color: #d94e88;
+    margin-bottom: 15px;
+}
+
+.description {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #fff0f6;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 5px solid #e879a9;
+}
+
+.card h3 {
+    color: #d94e88;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin-top: 16px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 7px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #e879a9;
+}
+
+button {
+    background: #e879a9;
+    color: white;
+    padding: 14px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    margin-top: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d94e88;
+}
+
+#hasil {
+    display: none;
+    background: #fff0f6;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.kontak {
+    text-align: center;
+    line-height: 2;
+}
+
+footer {
+    background: #e879a9;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .container {
+        margin: 20px 12px;
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header id="home">
+    <h1>♡ CODE ACADEMY ♡</h1>
+    <p>Belajar Coding, Bangun Masa Depan!</p>
+</header>
+
+<!-- NAVIGASI -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#materi">Buku Materi</a>
+    <a href="#bimbingan">Bimbingan</a>
+    <a href="#daftar">Pendaftaran</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<!-- BERANDA -->
+<section class="hero">
+    <h2>Welcome to Code Academy!</h2>
+    <p>
+        Tempat belajar pemrograman untuk pemula.
+        <br>
+        Pelajari teknologi, kembangkan kreativitas,
+        dan buat website pertamamu bersama kami.
+    </p>
+</section>
+
+<!-- BUKU MATERI -->
+<section class="container" id="materi">
+    <h2>📚 Buku Materi Coding</h2>
+    <p class="description">
+        Pelajari berbagai bahasa pemrograman
+        melalui materi yang mudah dipahami.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Belajar membuat struktur halaman website.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Belajar mendesain tampilan website agar menarik.</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Belajar membuat website menjadi interaktif.</p>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <p>Belajar dasar pemrograman menggunakan Python.</p>
+        </div>
+
+        <div class="card">
+            <h3>PHP</h3>
+            <p>Belajar pemrograman website dari sisi server.</p>
+        </div>
+
+        <div class="card">
+            <h3>MySQL</h3>
+            <p>Belajar mengelola dan menyimpan data menggunakan database.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- BIMBINGAN -->
+<section class="container" id="bimbingan">
+    <h2>👩‍💻 Layanan Bimbingan</h2>
+    <p class="description">
+        Dapatkan pendampingan belajar sesuai kebutuhanmu.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Bimbingan Pemula</h3>
+            <p>
+                Pembelajaran dasar coding untuk siswa
+                yang baru mengenal pemrograman.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bimbingan Website</h3>
+            <p>
+                Pendampingan membuat website
+                menggunakan HTML, CSS, dan JavaScript.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Bimbingan Privat</h3>
+            <p>
+                Pembelajaran personal bersama tutor
+                dengan materi sesuai kebutuhan.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PENDAFTARAN -->
+<section class="container" id="daftar">
+
+    <h2>Formulir Pendaftaran</h2>
+
+    <p class="description">
+        Isi data diri berikut untuk bergabung
+        bersama Code Academy.
+    </p>
+
+    <form id="formDaftar">
+
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama"
+        placeholder="Masukkan nama lengkap" required>
+
+        <label>Tempat, Tanggal Lahir</label>
+        <input type="text" id="ttl"
+        placeholder="Contoh: Blitar, 12 Mei 2010" required>
+
+        <label>Nomor HP / WhatsApp</label>
+        <input type="tel" id="hp"
+        placeholder="08xxxxxxxxxx" required>
+
+        <label>Email</label>
+        <input type="email" id="email"
+        placeholder="Masukkan email">
+
+        <label>Alamat</label>
+        <textarea id="alamat" rows="3"
+        placeholder="Masukkan alamat lengkap" required></textarea>
+
+        <label>Pilih Program Coding</label>
+        <select id="program" required>
+            <option value="">-- Pilih Program --</option>
+            <option>HTML dan CSS</option>
+            <option>JavaScript</option>
+            <option>Python</option>
+            <option>PHP dan MySQL</option>
+            <option>Web Development</option>
+        </select>
+
+        <label>Pilih Buku Materi</label>
+        <select id="buku" required>
+            <option value="">-- Pilih Buku --</option>
+            <option>Buku HTML dan CSS</option>
+            <option>Buku JavaScript</option>
+            <option>Buku Python</option>
+            <option>Buku PHP dan MySQL</option>
+            <option>Paket Semua Buku</option>
+        </select>
+
+        <label>Pilih Bimbingan</label>
+        <select id="bimbing" required>
+            <option value="">-- Pilih Bimbingan --</option>
+            <option>Bimbingan Pemula</option>
+            <option>Bimbingan Website</option>
+            <option>Bimbingan Privat</option>
+        </select>
+
+        <label>Pilih Jadwal Les</label>
+        <select id="jadwal" required>
+            <option value="">-- Pilih Jadwal --</option>
+            <option>Senin - Rabu</option>
+            <option>Selasa - Kamis</option>
+            <option>Jumat - Sabtu</option>
+        </select>
+
+        <button type="submit">DAFTAR SEKARANG</button>
+
+    </form>
+
+    <div id="hasil"></div>
+
+</section>
+
+<!-- KONTAK -->
+<section class="container" id="kontak">
+    <h2>Hubungi Kami</h2>
+
+    <div class="kontak">
+        <p>📱 WhatsApp: 0813-5759-4057</p>
+        <p>✉ Email: codeacademy@gmail.com</p>
+        <p>📍 Indonesia</p>
+        <p>Jam Operasional: Senin - Jumat</p>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h3>♡ CODE ACADEMY ♡</h3>
+    <p>Belajar Hari Ini, Sukses di Masa Depan.</p>
+    <p>© 2026 Code Academy</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+document.getElementById("formDaftar")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    let nama = document.getElementById("nama").value;
+    let hp = document.getElementById("hp").value;
+    let program = document.getElementById("program").value;
+    let buku = document.getElementById("buku").value;
+    let bimbing = document.getElementById("bimbing").value;
+    let jadwal = document.getElementById("jadwal").value;
+
+    let hasil = document.getElementById("hasil");
+
+    hasil.style.display = "block";
+
+    hasil.innerHTML = `
+        <h3>Pendaftaran Berhasil!</h3>
+        <p>Terima kasih, ${nama}.</p>
+        <p>Nomor HP: ${hp}</p>
+        <p>Program: ${program}</p>
+        <p>Buku Materi: ${buku}</p>
+        <p>Bimbingan: ${bimbing}</p>
+        <p>Jadwal: ${jadwal}</p>
+        <br>
+        <p>Silakan hubungi admin untuk informasi
+        pendaftaran selanjutnya.</p>
+    `;
+
+    hasil.scrollIntoView({behavior: "smooth"});
+
+    this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
